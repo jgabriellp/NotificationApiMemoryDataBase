@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|c:\\users\\jogap\\projetos asp.net\\testenotificationapi\\testenotificationapi\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|solutionrelative:testenotificationapi\\controllers\\notificationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|c:\\users\\jogap\\projetos asp.net\\testenotificationapi\\testenotificationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|solutionrelative:testenotificationapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|c:\\users\\jogap\\projetos asp.net\\testenotificationapi\\testenotificationapi\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|solutionrelative:testenotificationapi\\services\\notificationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|c:\\users\\jogap\\projetos asp.net\\testenotificationapi\\testenotificationapi\\entity\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F61DBB55-6FE9-4BCE-B27E-252B9A74F0CF}|TesteNotificationApi\\TesteNotificationApi.csproj|solutionrelative:testenotificationapi\\entity\\notification.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Program.cs",
+              "RelativeDocumentMoniker": "TesteNotificationApi\\Program.cs",
+              "ToolTip": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Program.cs",
+              "RelativeToolTip": "TesteNotificationApi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:35:42.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "NotificationController.cs",
+              "DocumentMoniker": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Controllers\\NotificationController.cs",
+              "RelativeDocumentMoniker": "TesteNotificationApi\\Controllers\\NotificationController.cs",
+              "ToolTip": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Controllers\\NotificationController.cs",
+              "RelativeToolTip": "TesteNotificationApi\\Controllers\\NotificationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:31:39.273Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationService.cs",
+              "DocumentMoniker": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Services\\NotificationService.cs",
+              "RelativeDocumentMoniker": "TesteNotificationApi\\Services\\NotificationService.cs",
+              "ToolTip": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Services\\NotificationService.cs",
+              "RelativeToolTip": "TesteNotificationApi\\Services\\NotificationService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAgwD4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:25:58.537Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Notification.cs",
+              "DocumentMoniker": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Entity\\Notification.cs",
+              "RelativeDocumentMoniker": "TesteNotificationApi\\Entity\\Notification.cs",
+              "ToolTip": "C:\\Users\\Jogap\\Projetos Asp.NET\\TesteNotificationApi\\TesteNotificationApi\\Entity\\Notification.cs",
+              "RelativeToolTip": "TesteNotificationApi\\Entity\\Notification.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:24:25.724Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
